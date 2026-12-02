@@ -1,0 +1,6 @@
+{
+  "name": "Sunlit Margins — Grade 12 HUMSS Blog",
+  "description": "Personal blog of a Grade 12 HUMSS student featuring an introduction, About Me section, and the Biography of Michelle Morales Gatip.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
